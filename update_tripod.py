@@ -35,8 +35,8 @@ MAIN = {  # item -> new "Reported on page" text
           f"{CY} (detection by access to care); Tables 4, 5, and 7",
     "15": "Methods, Model Development, Validation, and Performance Measures; Explainability, Additional, and Post Hoc "
           "Analyses; Discussion, Clinical Implications (recommended action for each risk category)",
-    "18f": "Data Availability (GitHub repository, MIT License; code of the post hoc clinical yield analysis to be "
-           "added to the same repository)",
+    "18f": "Data Availability (GitHub repositories, MIT License: model development code and the code of the post hoc "
+           "clinical yield analysis)",
     "20a": "Results, Baseline Characteristics of the Study Population; Figure 2 (including the post hoc KNHANES 2024 "
            "cohort); Table 1",
     "21": "Results, Baseline Characteristics of the Study Population; Figure 2; Tables 1, 2, 5-7, S9-S12, and S15-S17",

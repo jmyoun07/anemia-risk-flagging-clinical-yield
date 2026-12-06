@@ -560,7 +560,8 @@ set_text(find("Prediction models developed from Korean national survey data"),
     "routine use.")
 
 p = find("KNHANES data are available from the Korea Disease Control")
-add_text(p, " The code of the post hoc clinical yield analysis will be added to the same repository.")
+add_text(p, " The code of the post hoc clinical yield analysis, including the KNHANES 2024 validation, is available at "
+         "https://github.com/jmyoun07/anemia-risk-flagging-clinical-yield under the MIT License.")
 ab = find("LP: linear predictor")
 insert_after(ab._p, ab, "MCV: mean corpuscular volume")
 

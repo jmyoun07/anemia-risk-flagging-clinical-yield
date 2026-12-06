@@ -16,5 +16,5 @@ def load(y):
         if c not in d: d[c] = np.nan
     return d, path
 prep.load_knhanes_year = load
-prep.ROOT = Path("C:/Users/jimmy")
+prep.ROOT = Path(KN.resolve().anchor)  # manifest paths are stored relative to the drive root
 prep.main()
